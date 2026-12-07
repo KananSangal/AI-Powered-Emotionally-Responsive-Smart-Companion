@@ -220,8 +220,8 @@ A secure, non-invasive overview for parents to track emotional trends, physical 
 ## 8. 🚀 Local Simulation & Quickstart Guide
 
 1. Backend Server Setup:
-   - Command: git clone https://github.com/your-username/kyros.git
-   - Command: cd kyros/backend
+   - Command: git clone https://github.com/KananSangal/AI-Powered-Emotionally-Responsive-Smart-Companion.git
+  -  Command: cd AI-Powered-Emotionally-Responsive-Smart-Companion/backend
    - Command: pip install fastapi uvicorn websockets
    - Command: python -m uvicorn app:app --host 0.0.0.0 --port 8000 --reload
 
